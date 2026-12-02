@@ -17,7 +17,16 @@ Provide source and target local refs or attached checkout paths. The target is t
 
 ## Use Agents
 
-Use the Factory orchestrator and planner agent where installed. Follow `docs/retrofit/workflow.md` for evidence gathering, role boundaries, the G0 clarification gate, the G1 handoff and the use of existing audit formats. Keep any discovery and planning outputs out of the product diff.
+Route through `orchestrator-agent` to `planner-agent`. Use the existing quality and test agents to shape the regression package. Apply the scope and audit conventions in `docs/retrofit/workflow.md`.
+
+## Delegate to Subagents
+
+- `.github/subagents/retrofit-behavior-analyst.md` traces intent and cross-branch behavior.
+- Reuse `open-questions-cataloger` for the G0 decision register and `audit-trail-writer` for the Factory audit receipt, where installed.
+
+## Use Skills
+
+Load `.github/skills/retrofit-planning/SKILL.md` for revision-pinned analysis, clarification and the G1 review handoff.
 
 ## Definition of Done
 

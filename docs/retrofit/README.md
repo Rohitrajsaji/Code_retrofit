@@ -4,7 +4,7 @@
 
 ## Install in AI Factory
 
-Copy `tools/retrofit/` and `docs/retrofit/` to the destination root. Copy the command for each assistant you use. Keep the paths intact.
+Copy `tools/retrofit/` and `docs/retrofit/` to the destination root. Copy the command for each assistant you use. Keep the paths intact, including the matching IDE's `subagents/retrofit-behavior-analyst.md` and `skills/retrofit-planning/SKILL.md` below. The bundle reuses the destination's existing orchestrator, planner, quality and test agents.
 
 | Assistant | Entry point |
 |---|---|
@@ -12,6 +12,8 @@ Copy `tools/retrofit/` and `docs/retrofit/` to the destination root. Copy the co
 | Cursor | `.cursor/commands/ai-factory-retrofit.md` |
 | GitHub Copilot | `.github/prompts/ai-factory-retrofit.prompt.md` |
 | Codex | Ask for “AI Factory retrofit discovery” and reference `docs/retrofit/workflow.md` |
+
+For Claude Code, Cursor and Copilot, copy the specialist and skill from the matching `.claude`, `.cursor` or `.github` directory. For Codex, use the shared workflow and refer to the specialist and skill in the bundled `.claude` directory.
 
 When incorporating the bundle into a standalone Starter Kit, copy the same paths into the kit root and register `/ai-factory-retrofit` in its command catalog. If the destination orchestrator dispatches from an explicit registry, map this command to its discovery and planner handoff. The full AI Factory catalogs, policies and agents are owned by the destination.
 
