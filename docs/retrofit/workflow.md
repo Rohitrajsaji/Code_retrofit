@@ -2,7 +2,7 @@
 
 ## Objective
 
-Prepare a governed local integration plan that preserves the intended behavior from two branches or two checkouts of the same application.
+Deliver a governed local integration that preserves the intended behavior from two branches or two checkouts of the same application.
 
 ## Runtime Inputs
 
@@ -32,16 +32,12 @@ Load the `retrofit-planning` skill in the command's IDE directory. Codex and sta
 3. Route unresolved findings through the open-questions cataloger. At G0, present one numbered set of blocking questions with evidence from both sides, the user-visible consequence and feasible choices. Include baseline blockers from discovery. Record each human decision against its question. A baseline blocker needs a fresh discovery result before planning proceeds.
 4. Draft the integration plan and regression matrix when the blocking decisions are available. Give each source and target change a disposition, a reason, and links to the supporting decisions and proposed checks. An exclusion requires a human decision. Cover incoming behavior, retained target behavior, resolved conflicts and affected end-to-end journeys. Include ordered candidate steps, module ownership, repository-configured checks and expected outcomes in the review document.
 5. Rerun discovery from the same local inputs and validate the draft using `tools/retrofit/validate_plan.py`. If the manifest changed, review the deltas and update the draft before presenting it. Present the merged plan and test package for human review with the returned fingerprint.
-6. End this release's workflow at G1. Keep a developer's response in the Factory's existing audit location or the operator's selected scratch location. Product and test files belong to later implementation phases.
+6. Run the approved G1 prepare step and delegate scoped implementation in the candidate. Follow `docs/retrofit/delivery.md` to execute each approved test, review the exact diff and report, obtain G2, and apply locally.
 
 ## Definition of Done
 
-- Inputs and snapshots are pinned.
-- Blocking questions have human decisions.
-- Every inventory entry has a disposition and linked evidence.
-- The regression package covers behavior from each side and interactions between them.
-- A validation receipt binds the exact draft to the discovery manifest. The developer can review the draft at G1.
+The accepted diff is present in the selected target checkout. The run has a verified candidate fingerprint, baseline and candidate results, recorded human acceptance, and an applied status. Surface blockers with run stage and recovery instructions.
 
 ## Next command
 
-Finish with the plan, test cases, open blockers and validation receipt. Resume this command when inputs or decisions change.
+Report the local result and evidence directory.

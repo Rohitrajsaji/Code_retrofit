@@ -1,6 +1,6 @@
 # AI Factory retrofit command bundle
 
-`/ai-factory-retrofit` compares two **committed local Git snapshots** and prepares a preservation plan for review. This first release implements read-only discovery and draft validation. G0 gathers decisions about ambiguous behavior. G1 is the plan approval handoff. Candidate implementation, application test execution, G2 acceptance and guarded target delivery are the next milestones.
+`/ai-factory-retrofit` compares two **committed local Git snapshots** and prepares a preservation plan for review. Discovery and planning lead into operator-approved preparation, isolated regression checks and local delivery. See [the delivery guide](delivery.md) for the supported host and the release qualification test.
 
 ## Install in AI Factory
 
@@ -15,7 +15,7 @@ Copy `tools/retrofit/` and `docs/retrofit/` to the destination root. Copy the co
 
 For Claude Code, Cursor and Copilot, copy the specialist and skill from the matching `.claude`, `.cursor` or `.github` directory. For Codex, use the shared workflow and refer to the specialist and skill in the bundled `.claude` directory.
 
-When incorporating the bundle into a standalone Starter Kit, copy the same paths into the kit root and register `/ai-factory-retrofit` in its command catalog. If the destination orchestrator dispatches from an explicit registry, map this command to its discovery and planner handoff. The full AI Factory catalogs, policies and agents are owned by the destination.
+When incorporating the bundle into a standalone Starter Kit, copy the same paths into the kit root and register `/ai-factory-retrofit` in its command catalog. If the destination orchestrator dispatches from an explicit registry, map this command to its discovery and planner handoff. Copy `tools/retrofit/` as a unit, including the Linux delivery runtime. The full AI Factory catalogs, policies and agents are owned by the destination.
 
 ## Run discovery
 

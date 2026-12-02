@@ -2,7 +2,7 @@
 
 ## Objective
 
-Compare two local committed snapshots and prepare a governed preservation and regression plan.
+Compare local snapshots, resolve behavior gaps, approve a plan, implement it in an isolated candidate and deliver the reviewed local changes.
 
 ## Runtime Inputs
 
@@ -23,8 +23,8 @@ Load `.cursor/skills/retrofit-planning/SKILL.md` for revision-pinned analysis, c
 
 ## Definition of Done
 
-The developer receives a pinned Git comparison and any blocking questions first. Once all blockers have human decisions, present the validated draft and regression package for G1 review. This release ends at that handoff.
+Execute G0 and G1 using the planning skill. Continue using `docs/retrofit/delivery.md` for the human-approved candidate, isolated verification, independent review and G2. Module owners edit only approved candidate paths. The orchestrator delegates test execution and code/security review under the target Factory scope.
 
 ## Next command
 
-Resume `/ai-factory-retrofit` with updated inputs or decisions when needed.
+Return the delivery receipt and uncommitted diff. For an interrupted run, inspect the saved stage and resume as described in the delivery guide.

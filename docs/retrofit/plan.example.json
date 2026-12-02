@@ -39,7 +39,20 @@
       "id": "TC-001",
       "behavior": "Confirm a shipment, dispatch it, then retry dispatch.",
       "check": "Run the shipment/inventory end-to-end test.",
-      "expected_result": "Exactly one stock reservation exists."
+      "expected_result": "Exactly one stock reservation exists.",
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ]
     }
+  ],
+  "allowed_paths": [
+    "src/shipment.py",
+    "src/inventory.py",
+    "tests/test_reservation.py"
   ]
 }
