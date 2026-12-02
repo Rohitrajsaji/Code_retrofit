@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "manifest_sha256": "SHA256_FROM_DISCOVERY",
+  "questions": [
+    {
+      "id": "Q-001",
+      "evidence": "SRC-0001 and TGT-0001 reach the same state transition.",
+      "question": "Which event owns the reservation?",
+      "decision": "Reserve on confirmation and reuse the reservation on a retried dispatch.",
+      "decided_by": "Human decision owner"
+    }
+  ],
+  "preservation": [
+    {
+      "id": "SRC-0001",
+      "disposition": "combine",
+      "reason": "Retain the shipment transition and reuse the existing reservation.",
+      "question_ids": [
+        "Q-001"
+      ],
+      "test_ids": [
+        "TC-001"
+      ]
+    },
+    {
+      "id": "TGT-0001",
+      "disposition": "retain_target",
+      "reason": "Retain the inventory reservation on confirmation.",
+      "question_ids": [
+        "Q-001"
+      ],
+      "test_ids": [
+        "TC-001"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "TC-001",
+      "behavior": "Confirm a shipment, dispatch it, then retry dispatch.",
+      "check": "Run the shipment/inventory end-to-end test.",
+      "expected_result": "Exactly one stock reservation exists."
+    }
+  ]
+}
